@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <meta name="description" content="Эффективная программа для снижения веса без вреда для здоровья. Персональный подход и стабильные результаты">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        :root {
+            --primary-color: #4caf50;
+            --secondary-color: #2e7d32;
+            --accent-color: #81c784;
+            --light-color: #f1f8e9;
+            --dark-color: #1b5e20;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+        
+        .navbar {
+            background-color: var(--secondary-color);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .hero-section {
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.7)), url('https://avatars.mds.yandex.net/i?id=3e63b5ac779899ea10e4b88821549875569a67aa-7732367-images-thumbs&ref=rim&n=33&w=303&h=202');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: white;
+            padding: 150px 0;
+            text-align: center;
+        }
+        
+        .section-title {
+            color: var(--secondary-color);
+            position: relative;
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+        }
+        
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 80px;
+            height: 3px;
+            background-color: var(--primary-color);
+        }
+        
+        .text-center .section-title:after {
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        .feature-card {
+            background: white;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            height: 100%;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        
+        .feature-icon {
+            width: 70px;
+            height: 70px;
+            background-color: var(--light-color);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            color: var(--primary-color);
+            font-size: 30px;
+        }
+        
+        .program-step {
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            margin-bottom: 20px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+            border-left: 4px solid var(--primary-color);
+        }
+        
+        .step-number {
+            display: inline-block;
+            width: 40px;
+            height: 40px;
+            background-color: var(--primary-color);
+            color: white;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 40px;
+            margin-right: 15px;
+            font-weight: bold;
+        }
+        
+        .benefit-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        
+        .benefit-icon {
+            color: var(--primary-color);
+            margin-right: 15px;
+            font-size: 20px;
+        }
+        
+        .testimonial-card {
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            margin-bottom: 20px;
+        }
+        
+        .testimonial-avatar {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-right: 15px;
+        }
+        
+        .results-section {
+            background: linear-gradient(to right, var(--secondary-color), var(--dark-color));
+            color: white;
+            padding: 60px 0;
+        }
+        
+        .result-item {
+            text-align: center;
+            padding: 20px;
+        }
+        
+        .result-number {
+            font-size: 48px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+        
+        .result-text {
+            font-size: 18px;
+        }
+        
+        .cta-section {
+            background: linear-gradient(rgba(76, 175, 80, 0.9), rgba(46, 125, 50, 0.9)), url('https://avatars.mds.yandex.net/i?id=3e63b5ac779899ea10e4b88821549875569a67aa-7732367-images-thumbs&ref=rim&n=33&w=303&h=202');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 80px 0;
+            text-align: center;
+        }
+        
+        .btn-primary {
+            background-color: var(--primary-color);
+            border-color: var(--primary-color);
+            padding: 12px 30px;
+            font-weight: 600;
+        }
+        
+        .btn-primary:hover {
+            background-color: var(--secondary-color);
+            border-color: var(--secondary-color);
+        }
+        
+        .btn-outline-primary {
+            color: var(--primary-color);
+            border-color: var(--primary-color);
+        }
+        
+        .btn-outline-primary:hover {
+            background-color: var(--primary-color);
+            border-color: var(--primary-color);
+        }
+        
+        .price-card {
+            background: white;
+            border-radius: 10px;
+            padding: 40px 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .price-badge {
+            position: absolute;
+            top: 20px;
+            right: -30px;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 5px 30px;
+            transform: rotate(45deg);
+            font-size: 14px;
+        }
+        
+        .price {
+            font-size: 48px;
+            font-weight: 700;
+            color: var(--secondary-color);
+            margin: 20px 0;
+        }
+        
+        .price-period {
+            color: #777;
+            font-size: 16px;
+        }
+        
+        .back-to-home {
+            color: white;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        
+        .back-to-home:hover {
+            color: var(--light-color);
+        }
+        
+        footer {
+            background-color: var(--dark-color);
+            color: white;
+            padding: 40px 0 20px;
+        }
+        
+        .footer-links a {
+            color: #ccc;
+            text-decoration: none;
+            margin-right: 15px;
+        }
+        
+        .footer-links a:hover {
+            color: white;
+        }
+        
+        .social-icons a {
+            color: white;
+            font-size: 20px;
+            margin-right: 15px;
+        }
+        
+        .nutrition-plan {
+            background-color: var(--light-color);
+            border-radius: 10px;
+            padding: 25px;
+            margin-bottom: 20px;
+        }
+        
+        .plan-day {
+            margin-bottom: 15px;
+            padding-bottom: 15px;
+            border-bottom: 1px dashed #ccc;
+        }
+        
+        .plan-day:last-child {
+            border-bottom: none;
+        }
+    </style>
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-heart-pulse me-2"></i>Снижение Веса
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Главная</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="detox.html">Детокс-программа</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">О нас</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Контакты</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Герой-секция -->
+    <section class="hero-section">
+        <div class="container">                    
+            <a href="index.html" class="back-to-home">
+                <i class="bi bi-arrow-left me-2"></i>Назад к услугам
+            </a>
+            <h1 class="display-4 fw-bold mb-4">Программа снижения веса</h1>
+            <p class="lead mb-4">Эффективное и безопасное похудение с долгосрочным результатом</p>
+            <p class="mb-5">Персональный подход, научно обоснованные методики и поддержка на каждом этапе</p>
+            <a href="#pricing" class="btn btn-primary btn-lg me-2">Начать худеть</a>
+        </div>
+    </section>
+
+    <!-- О программе -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h2 class="section-title">Персональная программа снижения веса</h2>
+                    <p>Наша программа разработана диетологами и нутрициологами с учетом индивидуальных особенностей каждого клиента. Мы не предлагаем универсальных решений, а создаем персонализированный план, который учитывает ваш образ жизни, пищевые привычки и цели.</p>
+                    <p>Программа направлена не только на снижение веса, но и на формирование здоровых привычек питания, которые помогут сохранить результат на долгие годы.</p>
+                    
+                    <div class="mt-4">
+                        <div class="benefit-item">
+                            <i class="bi bi-check-circle-fill benefit-icon"></i>
+                            <span>Индивидуальный план питания</span>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="bi bi-check-circle-fill benefit-icon"></i>
+                            <span>Постепенное снижение веса без вреда для здоровья</span>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="bi bi-check-circle-fill benefit-icon"></i>
+                            <span>Коррекция пищевых привычек</span>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="bi bi-check-circle-fill benefit-icon"></i>
+                            <span>Поддержка и консультации на всех этапах</span>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="bi bi-check-circle-fill benefit-icon"></i>
+                            <span>Формирование навыков для поддержания веса</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <img src="img/55.jpg" alt="Здоровое питание для снижения веса" class="img-fluid rounded shadow"/>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title text-center">Почему наша программа эффективна?</h2>
+            <div class="row g-4 mt-4">
+                <div class="col-md-4">
+                    <div class="feature-card text-center">
+                        <div class="feature-icon">
+                            <i class="bi bi-person-check"></i>
+                        </div>
+                        <h4>Индивидуальный подход</h4>
+                        <p>Программа адаптируется под ваши особенности, предпочтения и цели. Мы учитываем возраст, пол, уровень активности и состояние здоровья.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card text-center">
+                        <div class="feature-icon">
+                            <i class="bi bi-graph-up"></i>
+                        </div>
+                        <h4>Научный подход</h4>
+                        <p>Все рекомендации основаны на последних научных исследованиях в области диетологии и нутрициологии.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card text-center">
+                        <div class="feature-icon">
+                            <i class="bi bi-heart"></i>
+                        </div>
+                        <h4>Безопасность для здоровья</h4>
+                        <p>Мы против экстремальных диет. Наша программа обеспечивает постепенное снижение веса без вреда для организма.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Результаты -->
+    <section class="results-section">
+        <div class="container">
+            <h2 class="text-center mb-5">Средние результаты участников</h2>
+            <div class="row">
+                <div class="col-md-3">
+                    <div class="result-item">
+                        <div class="result-number">5-8 кг</div>
+                        <div class="result-text">снижение веса за первый месяц</div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="result-item">
+                        <div class="result-number">12-18 кг</div>
+                        <div class="result-text">снижение веса за 3 месяца</div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="result-item">
+                        <div class="result-number">95%</div>
+                        <div class="result-text">участников сохраняют результат через год</div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="result-item">
+                        <div class="result-number">100%</div>
+                        <div class="result-text">участников улучшили самочувствие</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Детали программы -->
+    <section id="index" class="py-5">
+        <div class="container">
+            <h2 class="section-title text-center">Как работает программа</h2>
+            
+            <div class="row mt-4">
+                <div class="col-lg-6">
+                    <div class="program-step">
+                        <h4><span class="step-number">1</span> Диагностика и анализ</h4>
+                        <p>Первичная консультация, анализ текущего состояния здоровья, пищевых привычек и образа жизни. Определение реалистичных целей.</p>
+                    </div>
+                    
+                    <div class="program-step">
+                        <h4><span class="step-number">2</span> Разработка плана</h4>
+                        <p>Создание индивидуального плана питания, рекомендации по физической активности и коррекции образа жизни.</p>
+                    </div>
+                    
+                    <div class="program-step">
+                        <h4><span class="step-number">3</span> Реализация</h4>
+                        <p>Поэтапное внедрение изменений в питание и образ жизни с постоянной поддержкой специалиста.</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6">
+                    <div class="program-step">
+                        <h4><span class="step-number">4</span> Мониторинг и коррекция</h4>
+                        <p>Регулярный контроль прогресса, корректировка плана при необходимости, решение возникающих трудностей.</p>
+                    </div>
+                    
+                    <div class="program-step">
+                        <h4><span class="step-number">5</span> Стабилизация</h4>
+                        <p>Постепенный переход к режиму поддержания веса, формирование навыков для сохранения результата.</p>
+                    </div>
+                    
+                    <div class="program-step">
+                        <h4><span class="step-number">6</span> Поддержка после программы</h4>
+                        <p>Консультации и рекомендации для поддержания достигнутого результата в долгосрочной перспективе.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Пример питания -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title text-center">Пример плана питания на день</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="nutrition-plan">
+                        <div class="plan-day">
+                            <h5>Завтрак (8:00)</h5>
+                            <p>Омлет из 2 яиц с овощами, цельнозерновой хлеб, зеленый чай</p>
+                        </div>
+                        <div class="plan-day">
+                            <h5>Перекус (11:00)</h5>
+                            <p>Яблоко или груша, горсть орехов</p>
+                        </div>
+                        <div class="plan-day">
+                            <h5>Обед (14:00)</h5>
+                            <p>Запеченная куриная грудка с овощами, гречневая каша, салат из свежих овощей</p>
+                        </div>
+                        <div class="plan-day">
+                            <h5>Перекус (17:00)</h5>
+                            <p>Натуральный йогурт с ягодами</p>
+                        </div>
+                        <div class="plan-day">
+                            <h5>Ужин (19:00)</h5>
+                            <p>Рыба на пару с тушеными овощами, салат из зелени</p>
+                        </div>
+                    </div>
+                    <p class="text-center text-muted">* План питания индивидуален и корректируется под каждого участника</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="section-title text-center">Истории успеха</h2>
+            <div class="row g-4 mt-4">
+                <div class="col-md-4">
+                    <div class="testimonial-card">
+                        <div class="d-flex align-items-center mb-3">
+                            <img src="https://randomuser.me/api/portraits/women/45.jpg" alt="Елена" class="testimonial-avatar">
+                            <div>
+                                <h5 class="mb-0">Елена</h5>
+                                <small>Сбросила 15 кг за 3 месяца</small>
+                            </div>
+                        </div>
+                        <p class="mb-0">"После рождения второго ребенка не могла вернуться в форму. Благодаря программе не только похудела, но и научилась правильно питаться. Теперь вся семья питается здоровой пищей!"</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testimonial-card">
+                        <div class="d-flex align-items-center mb-3">
+                            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Андрей" class="testimonial-avatar">
+                            <div>
+                                <h5 class="mb-0">Андрей</h5>
+                                <small>Сбросил 22 кг за 5 месяцев</small>
+                            </div>
+                        </div>
+                        <p class="mb-0">"Никогда не думал, что смогу похудеть без изнурительных тренировок. Программа научила меня правильно питаться, и вес уходил постепенно и без возврата. Чувствую себя на 20 лет моложе!"</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testimonial-card">
+                        <div class="d-flex align-items-center mb-3">
+                            <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Ольга" class="testimonial-avatar">
+                            <div>
+                                <h5 class="mb-0">Ольга</h5>
+                                <small>Сбросила 18 кг за 4 месяца</small>
+                            </div>
+                        </div>
+                        <p class="mb-0">"Перепробовала множество диет, но вес всегда возвращался. Эта программа научила меня не просто худеть, а менять образ жизни. Уже год сохраняю результат и чувствую себя прекрасно!"</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Цены -->
+    <section id="pricing" class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title text-center">Выберите вариант участия</h2>
+            <div class="row justify-content-center mt-4">
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="price-card">
+                        <h4>Базовый курс</h4>
+                        <div class="price">8 900 ₽</div>
+                        <p class="price-period">в месяц</p>
+                        <ul class="list-unstyled my-4">
+                            <li class="mb-2"><i class="bi bi-check text-success me-2"></i>Индивидуальный план питания</li>
+                            <li class="mb-2"><i class="bi bi-check text-success me-2"></i>Рекомендации по тренировкам</li>
+                            <li class="mb-2"><i class="bi bi-check text-success me-2"></i>Еженедельные консультации</li>
+                            <li class="mb-2"><i class="bi bi-check text-success me-2"></i>Коррекция плана</li>
+                            <li class="mb-2"><i class="bi bi-x text-secondary me-2"></i>Ежедневная поддержка</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary w-100">Выбрать программу</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="price-card">
+                        <div class="price-badge">Популярный</div>
+                        <h4>Премиум курс</h4>
+                        <div class="price">12 900 ₽</div>
+                        <p class="price-period">в месяц</p>
+                        <ul class="list-unstyled my-4">
+                            <li class="mb-2"><i class="bi bi-check text-success me-2"></i>Все из базового пакета</li>
+                            <li class="mb-2"><i class="bi bi-check text-success me-2"></i>Ежедневная поддержка</li>
+                            <li class="mb-2"><i class="bi bi-check text-success me-2"></i>Экспресс-анализ продуктов</li>
+                            <li class="mb-2"><i class="bi bi-check text-success me-2"></i>Видеоконсультации</li>
+                            <li class="mb-2"><i class="bi bi-check text-success me-2"></i>План на 3 месяца со скидкой</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary w-100">Выбрать программу</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Призыв к действию -->
+    <section class="cta-section">
+        <div class="container">
+            <h2 class="mb-4">Готовы изменить свою жизнь?</h2>
+            <p class="lead mb-4">Начните путь к здоровому весу и отличному самочувствию уже сегодня!</p>
+            <a href="#pricing" class="btn btn-light btn-lg me-3">Выбрать программу</a>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5><i class="bi bi-heart-pulse me-2"></i>Снижение Веса</h5>
+                    <p>Эффективная программа для снижения веса без вреда для здоровья. Персональный подход и стабильные результаты.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Контакты</h5>
+                    <p><i class="bi bi-telephone me-2"></i>+7 (909) 093-20-42</p>
+                    <p><i class="bi bi-envelope me-2"></i>info@weightloss.ru</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Ссылки</h5>
+                    <div class="footer-links">
+                        <a href="index.html">Главная</a>
+                        <a href="about.html">О нас</a>
+                        <a href="contact.html">Контакты</a>
+                    </div>
+                    <div class="social-icons mt-3">
+                        <a href="@xydeeempravilno"><i class="bi bi-instagram"></i></a>
+                      
+                        <a href="t.me/xydeeempravilno"><i class="bi bi-telegram"></i></a>
+                        
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p>&copy; 2025 Программа Снижения Веса. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+
+</body>
+</html>

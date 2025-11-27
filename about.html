@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>О нас | Журнал Правильного Питания</title>
+    <meta name="description" content="Журнал Правильного Питания - ваш надежный гид в мире здорового образа жизни. Экспертные статьи, научные исследования и практические советы.">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/styles.css">.team-card {
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            text-align: center;
+            height: 100%;
+        }
+        
+        .team-avatar {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin: 0 auto 20px;
+            border: 4px solid var(--light-color);
+        }
+        
+        .stat-number {
+            font-size: 48px;
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+        
+        .stat-text {
+            font-size: 18px;
+            color: var(--light-text);
+        }
+        
+        .timeline {
+            position: relative;
+            padding-left: 30px;
+        }
+        
+        .timeline:before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background-color: var(--primary-color);
+        }
+        
+        .timeline-item {
+            position: relative;
+            margin-bottom: 30px;
+        }
+        
+        .timeline-item:before {
+            content: '';
+            position: absolute;
+            left: -38px;
+            top: 5px;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background-color: var(--primary-color);
+            border: 3px solid white;
+        }
+        
+        .timeline-year {
+            font-weight: bold;
+            color: var(--primary-color);
+            margin-bottom: 5px;
+        }
+        
+        .btn-primary:hover {
+            background-color: var(--secondary-color);
+            border-color: var(--secondary-color);
+        }
+        
+        .back-to-home {
+            color: var(--dark-color);
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        
+        .back-to-home:hover {
+            color: var(--primary-color);
+        }
+        
+        footer {
+            background-color: var(--dark-color);
+            color: white;
+            padding: 40px 0 20px;
+        }
+        
+        .footer-links a {
+            color: #ccc;
+            text-decoration: none;
+            margin-right: 15px;
+        }
+        
+        .footer-links a:hover {
+            color: white;
+        }
+        
+        .social-icons a {
+            color: white;
+            font-size: 20px;
+            margin-right: 15px;
+        }
+        
+        .contact-info {
+            background: var(--light-color);
+            border-radius: 10px;
+            padding: 30px;
+        }
+        
+        @media (max-width: 768px) {
+            .hero-section {
+                padding: 80px 0;
+            }
+            
+            .mission-card {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-journal-text me-2"></i>Журнал ПП
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Главная</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Контакты</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Герой-секция -->
+    <section class="hero-section">
+        <div class="container">
+                <h1 class="display-4 fw-bold mb-4">О нашем журнале</h1>
+            <p class="lead mb-4">Журнал Правильного Питания - ваш надежный проводник в мире здоровья и гармонии</p>
+        </div>
+    </section>
+
+    <!-- Миссия -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h2 class="section-title">Наша миссия</h2>
+                    <p>Мы создали Журнал Правильного Питания с одной важной целью - сделать знания о здоровом питании доступными, понятными и применимыми в повседневной жизни каждого человека.</p>
+                    <p>В современном мире, переполненном противоречивой информацией о диетах и питании, мы стремимся стать источником достоверных, научно обоснованных знаний, которые помогут нашим читателям принимать взвешенные решения о своем здоровье.</p>
+                    <p>Мы верим, что правильное питание - это не строгие ограничения, а осознанный выбор, который приносит радость, энергию и долголетие.</p>
+                </div>
+                <div class="col-lg-6">
+                    <div class="mission-card">
+                        <h3><i class="bi bi-bullseye me-2"></i>Наши цели</h3>
+                        <ul class="mt-3">
+                            <li class="mb-2">Разрушать мифы и заблуждения в области питания</li>
+                            <li class="mb-2">Предоставлять научно обоснованную информацию</li>
+                            <li class="mb-2">Вдохновлять на позитивные изменения в образе жизни</li>
+                            <li class="mb-2">Создавать сообщество единомышленников</li>
+                            <li class="mb-2">Помогать находить баланс между здоровьем и удовольствием</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ценности -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title text-center">Наши ценности</h2>
+            <div class="row g-4 mt-4">
+                <div class="col-md-4">
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="bi bi-search-heart"></i>
+                        </div>
+                        <h4>Научный подход</h4>
+                        <p>Все наши материалы основаны на актуальных научных исследованиях и проверенных данных. Мы сотрудничаем с диетологами, нутрициологами и врачами.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="bi bi-heart-handshake"></i>
+                        </div>
+                        <h4>Доступность</h4>
+                        <p>Мы говорим о сложных вещах простым языком. Наша задача - сделать знания о питании понятными для каждого, независимо от уровня подготовки.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="bi bi-shield-check"></i>
+                        </div>
+                        <h4>Достоверность</h4>
+                        <p>Мы тщательно проверяем всю информацию перед публикацией. Каждая статья проходит рецензирование у специалистов соответствующего профиля.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- История -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="section-title text-center">Наша история</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-year">2018</div>
+                            <h5>Основание журнала</h5>
+                            <p>Журнал Правильного Питания был основан группой энтузиастов - диетологов, врачей и журналистов, объединенных общей идеей создания качественного ресурса о здоровом питании.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">2019</div>
+                            <h5>Расширение команды</h5>
+                            <p>К нам присоединились известные эксперты в области нутрициологии, спортивной медицины и психологии питания. Запущена рубрика "Вопросы эксперту".</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">2020</div>
+                            <h5>Запуск мобильного приложения</h5>
+                            <p>Мы представили мобильное приложение с персонализированными планами питания, рецептами и трекерами прогресса. Наша аудитория превысила 100 000 читателей.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">2021</div>
+                            <h5>Международное признание</h5>
+                            <p>Журнал получил премию "Лучшее медицинское издание" и начал публикацию материалов на английском языке, расширив географию читателей.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">2022</div>
+                            <h5>Образовательные программы</h5>
+                            <p>Запущены онлайн-курсы и вебинары по основам правильного питания, которые прошли более 10 000 участников.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-year">2025</div>
+                            <h5>Новые горизонты</h5>
+                            <p>Мы продолжаем развиваться, внедряя новые форматы контента и расширяя тематику публикаций. Наша цель - помочь еще большему числу людей обрести здоровье через осознанное питание.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Команда -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title text-center">Наша команда</h2>
+            <div class="row g-4 mt-4">
+                <div class="col-md-4">
+                    <div class="team-card">
+                        <img src="img/glavnii_redaktor" alt="Анна Петрова" class="team-avatar"/>
+                        <h5>Анна Петрова</h5>
+                        <p class="text-primary">Главный редактор, диетолог</p>
+                        <p>Опыт работы - 12 лет. Автор бестселлера "Питание без крайностей". Специализируется на психологии пищевого поведения.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="team-card">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Дмитрий Смирнов" class="team-avatar">
+                        <h5>Дмитрий Смирнов</h5>
+                        <p class="text-primary">Врач-нутрициолог</p>
+                        <p>Кандидат медицинских наук. Специалист по спортивной нутрициологии и коррекции веса. Ведущий рубрики "Мифы о питании".</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="team-card">
+                        <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Мария Иванова" class="team-avatar">
+                        <h5>Мария Иванова</h5>
+                        <p class="text-primary">Шеф-повар, эксперт по ЗОЖ</p>
+                        <p>Автор кулинарных бестселлеров о здоровой кухне. Разрабатывает рецепты, которые сочетают пользу и изысканный вкус.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Статистика -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="section-title text-center">Журнал в цифрах</h2>
+            <div class="row text-center mt-4">
+                <div class="col-md-3">
+                    <div class="stat-number">250+</div>
+                    <div class="stat-text">опубликованных статей</div>
+                </div>
+                <div class="col-md-3">
+                    <div class="stat-number">50k+</div>
+                    <div class="stat-text">постоянных читателей</div>
+                </div>
+                <div class="col-md-3">
+                    <div class="stat-number">15</div>
+                    <div class="stat-text">экспертов в команде</div>
+                </div>
+                <div class="col-md-3">
+                    <div class="stat-number">5</div>
+                    <div class="stat-text">лет успешной работы</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Контакты -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h2 class="section-title">Свяжитесь с нами</h2>
+                    <p>Мы всегда рады обратной связи, новым идеям и сотрудничеству. Если у вас есть вопросы, предложения или вы хотите стать автором нашего журнала - напишите нам!</p>
+                    
+                    <div class="contact-info mt-4">
+                        <p><i class="bi bi-telephone me-2"></i> <strong>Телефон:</strong> +7 (909) 093-20-42</p>
+                        <p><i class="bi bi-geo-alt me-2"></i> <strong>Адрес:</strong> г. Москва, ул. Здоровая, д. 15</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5><i class="bi bi-journal-text me-2"></i>Журнал ПП</h5>
+                    <p>Ваш надежный гид в мире здорового питания и образа жизни. Научный подход, доступные знания и практические советы.</p>
+                </div>
+                
+                <div class="col-md-4 mb-4">
+                    <h5>Подпишитесь на нас</h5>
+                    <div class="social-icons mt-3">
+                        <a href="@xydeeempravilno"><i class="bi bi-instagram"></i></a>
+
+                        <a href="t.me/xydeeempravilno"><i class="bi bi-telegram"></i></a>
+
+                    </div>
+                    <p class="mt-3">Будьте в курсе новых публикаций!</p>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p>&copy; 2025 Журнал Правильного Питания. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

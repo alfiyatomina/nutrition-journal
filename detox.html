@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="7-дневная программа детоксикации организма для восстановления энергии и улучшения самочувствия">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        :root {
+            --primary-color: #4caf50;
+            --secondary-color: #2e7d32;
+            --accent-color: #81c784;
+            --light-color: #f1f8e9;
+            --dark-color: #1b5e20;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+        
+        .navbar {
+            background-color: var(--secondary-color);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .hero-section {
+            background: linear-gradient(rgba(76, 175, 80, 0.8), rgba(46, 125, 50, 0.9)), url('https://i.pinimg.com/736x/c0/b8/64/c0b864255b84ca305ef1f67834f96802.jpg');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+        }
+        
+        .section-title {
+            color: var(--secondary-color);
+            position: relative;
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+        }
+        
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 80px;
+            height: 3px;
+            background-color: var(--primary-color);
+        }
+        
+        .text-center .section-title:after {
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        .feature-card {
+            background: white;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            height: 100%;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+        
+        .feature-icon {
+            width: 70px;
+            height: 70px;
+            background-color: var(--light-color);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            color: var(--primary-color);
+            font-size: 30px;
+        }
+        
+        .program-day {
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            margin-bottom: 20px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+            border-left: 4px solid var(--primary-color);
+        }
+        
+        .day-number {
+            display: inline-block;
+            width: 40px;
+            height: 40px;
+            background-color: var(--primary-color);
+            color: white;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 40px;
+            margin-right: 15px;
+            font-weight: bold;
+        }
+        
+        .benefit-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+        
+        .benefit-icon {
+            color: var(--primary-color);
+            margin-right: 15px;
+            font-size: 20px;
+        }
+        
+        .testimonial-card {
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            margin-bottom: 20px;
+        }
+        
+        .testimonial-avatar {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-right: 15px;
+        }
+        
+        .cta-section {
+            background: linear-gradient(to right, var(--secondary-color), var(--dark-color));
+            color: white;
+            padding: 60px 0;
+            text-align: center;
+        }
+        
+        .btn-primary {
+            background-color: var(--primary-color);
+            border-color: var(--primary-color);
+            padding: 12px 30px;
+            font-weight: 600;
+        }
+        
+        .btn-primary:hover {
+            background-color: var(--secondary-color);
+            border-color: var(--secondary-color);
+        }
+        
+        .btn-outline-primary {
+            color: var(--primary-color);
+            border-color: var(--primary-color);
+        }
+        
+        .btn-outline-primary:hover {
+            background-color: var(--primary-color);
+            border-color: var(--primary-color);
+        }
+        
+        .price-card {
+            background: white;
+            border-radius: 10px;
+            padding: 40px 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .price-badge {
+            position: absolute;
+            top: 20px;
+            right: -30px;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 5px 30px;
+            transform: rotate(45deg);
+            font-size: 14px;
+        }
+        
+        .price {
+            font-size: 48px;
+            font-weight: 700;
+            color: var(--secondary-color);
+            margin: 20px 0;
+        }
+        
+        .price-period {
+            color: #777;
+            font-size: 16px;
+        }
+        
+        .back-to-home {
+            color: var(--primary-color);
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        
+        .back-to-home:hover {
+            color: var(--secondary-color);
+        }
+        
+        footer {
+            background-color: var(--dark-color);
+            color: white;
+            padding: 40px 0 20px;
+        }
+        
+        .footer-links a {
+            color: #ccc;
+            text-decoration: none;
+            margin-right: 15px;
+        }
+        
+        .footer-links a:hover {
+            color: white;
+        }
+        
+        .social-icons a {
+            color: white;
+            font-size: 20px;
+            margin-right: 15px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-droplet me-2"></i>Детокс-Программа
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Главная</a>
+                    </li>
+                    
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">О нас</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Контакты</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Герой-секция -->
+    <section class="hero-section">
+        <div class="container">
+            <a href="index.html" class="back-to-home">
+                <i class="bi bi-arrow-left me-2"></i>Назад к услугам
+            </a>
+            <h1 class="display-4 fw-bold mb-4">7-дневная детокс-программа</h1>
+            <p class="lead mb-4">Очистите организм, восстановите энергию и улучшите самочувствие всего за одну неделю</p>
+            <a href="#pricing" class="btn btn-light btn-lg me-2">Начать программу</a>
+            
+        </div>
+    </section>
+
+    <!-- О программе -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h2 class="section-title">Что такое детокс-программа?</h2>
+                    <p>Наша 7-дневная программа детоксикации разработана специалистами в области нутрициологии и здорового питания. Она помогает организму избавиться от накопленных токсинов, восстановить естественные процессы очищения и наполниться энергией.</p>
+                    <p>Программа включает в себя сбалансированное питание, специальные напитки, физические упражнения и рекомендации по образу жизни, которые помогут вам достичь максимальных результатов.</p>
+                    
+                    <div class="mt-4">
+                        <div class="benefit-item">
+                            <i class="bi bi-check-circle-fill benefit-icon"></i>
+                            <span>Очищение от токсинов и шлаков</span>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="bi bi-check-circle-fill benefit-icon"></i>
+                            <span>Улучшение работы пищеварительной системы</span>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="bi bi-check-circle-fill benefit-icon"></i>
+                            <span>Повышение уровня энергии</span>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="bi bi-check-circle-fill benefit-icon"></i>
+                            <span>Укрепление иммунной системы</span>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="bi bi-check-circle-fill benefit-icon"></i>
+                            <span>Улучшение состояния кожи</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <img src="img/the_right_foods.jpg" alt="Здоровое питание" class="img-fluid rounded shadow"/>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title text-center">Преимущества программы</h2>
+            <div class="row g-4 mt-4">
+                <div class="col-md-4">
+                    <div class="feature-card text-center">
+                        <div class="feature-icon">
+                            <i class="bi bi-heart-pulse"></i>
+                        </div>
+                        <h4>Улучшение здоровья</h4>
+                        <p>Нормализуется работа пищеварительной системы, укрепляется иммунитет, улучшается общее самочувствие.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card text-center">
+                        <div class="feature-icon">
+                            <i class="bi bi-lightning-charge"></i>
+                        </div>
+                        <h4>Прилив энергии</h4>
+                        <p>После завершения программы вы почувствуете прилив сил и энергии, исчезнет хроническая усталость.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card text-center">
+                        <div class="feature-icon">
+                            <i class="bi bi-flower1"></i>
+                        </div>
+                        <h4>Омоложение организма</h4>
+                        <p>Детокс способствует обновлению клеток, улучшению состояния кожи и замедлению процессов старения.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Детали программы -->
+    <section id="program-details" class="py-5">
+        <div class="container">
+            <h2 class="section-title text-center">Программа на 7 дней</h2>
+            <p class="text-center mb-5">Каждый день программы имеет свою специфику и направлен на определенные аспекты очищения организма.</p>
+            
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="program-day">
+                        <h4><span class="day-number">1</span> Подготовка и очищение</h4>
+                        <p>Плавный вход в программу. Исключаем тяжелую пищу, добавляем больше овощей и воды. Специальные травяные чаи для мягкого очищения.</p>
+                    </div>
+                    
+                    <div class="program-day">
+                        <h4><span class="day-number">2</span> Фокус на печень</h4>
+                        <p>Продукты, поддерживающие функцию печени: свекла, морковь, листовые зеленые овощи. Специальные смузи и соки.</p>
+                    </div>
+                    
+                    <div class="program-day">
+                        <h4><span class="day-number">3</span> Очищение кишечника</h4>
+                        <p>Увеличиваем потребление клетчатки. Добавляем ферментированные продукты для восстановления микрофлоры.</p>
+                    </div>
+                    
+                    <div class="program-day">
+                        <h4><span class="day-number">4</span> Глубокое очищение</h4>
+                        <p>День жидкого питания: соки, бульоны, травяные чаи. Даем отдых пищеварительной системе.</p>
+                    </div>
+                    
+                    <div class="program-day">
+                        <h4><span class="day-number">5</span> Восстановление</h4>
+                        <p>Постепенно возвращаем легкую твердую пищу. Акцент на пробиотики и пребиотики для восстановления микрофлоры.</p>
+                    </div>
+                    
+                    <div class="program-day">
+                        <h4><span class="day-number">6</span> Закрепление результатов</h4>
+                        <p>Сбалансированное питание с акцентом на растительные продукты. Продолжаем практики, способствующие детоксикации.</p>
+                    </div>
+                    
+                    <div class="program-day">
+                        <h4><span class="day-number">7</span> Выход из программы</h4>
+                        <p>Плавный переход к обычному питанию с учетом новых здоровых привычек. План поддержания результатов.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <h2 class="section-title text-center">Отзывы участников</h2>
+            <div class="row g-4 mt-4">
+                <div class="col-md-4">
+                    <div class="testimonial-card">
+                        <div class="d-flex align-items-center mb-3">
+                            <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="Мария" class="testimonial-avatar">
+                            <div>
+                                <h5 class="mb-0">Мария</h5>
+                                <small>Участница программы</small>
+                            </div>
+                        </div>
+                        <p class="mb-0">"После программы я почувствовала невероятную легкость! Исчезли проблемы с пищеварением, кожа стала чище, а энергии хватает на весь день. Рекомендую всем!"</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testimonial-card">
+                        <div class="d-flex align-items-center mb-3">
+                            <img src="https://randomuser.me/api/portraits/men/54.jpg" alt="Алексей" class="testimonial-avatar">
+                            <div>
+                                <h5 class="mb-0">Алексей</h5>
+                                <small>Участник программы</small>
+                            </div>
+                        </div>
+                        <p class="mb-0">"Сначала скептически относился к детоксу, но результат превзошел ожидания. Похудел на 3 кг, улучшилось самочувствие, стал лучше спать. Отличная программа!"</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testimonial-card">
+                        <div class="d-flex align-items-center mb-3">
+                            <img src="https://randomuser.me/api/portraits/women/67.jpg" alt="Ольга" class="testimonial-avatar">
+                            <div>
+                                <h5 class="mb-0">Ольга</h5>
+                                <small>Участница программы</small>
+                            </div>
+                        </div>
+                        <p class="mb-0">"Прошла программу дважды с перерывом в 3 месяца. Второй раз был даже эффективнее! Теперь планирую делать детокс регулярно для поддержания здоровья."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Цены -->
+    <section id="pricing" class="py-5">
+        <div class="container">
+            <h2 class="section-title text-center">Выберите вариант участия</h2>
+            <div class="row justify-content-center mt-4">
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="price-card">
+                        <div class="price-badge">Популярный</div>
+                        <h4>Базовая программа</h4>
+                        <div class="price">4 900 ₽</div>
+                        <p class="price-period">за 7-дневную программу</p>
+                        <ul class="list-unstyled my-4">
+                            <li class="mb-2"><i class="bi bi-check text-success me-2"></i>Подробный план питания</li>
+                            <li class="mb-2"><i class="bi bi-check text-success me-2"></i>Рецепты и списки покупок</li>
+                            <li class="mb-2"><i class="bi bi-check text-success me-2"></i>Рекомендации по упражнениям</li>
+                            <li class="mb-2"><i class="bi bi-check text-success me-2"></i>Доступ в закрытую группу</li>
+                            <li class="mb-2"><i class="bi bi-x text-secondary me-2"></i>Персональная консультация</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary w-100">Выбрать программу</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4 mb-4">
+                    <div class="price-card">
+                        <h4>Программа с поддержкой</h4>
+                        <div class="price">7 900 ₽</div>
+                        <p class="price-period">за 7-дневную программу</p>
+                        <ul class="list-unstyled my-4">
+                            <li class="mb-2"><i class="bi bi-check text-success me-2"></i>Все из базового пакета</li>
+                            <li class="mb-2"><i class="bi bi-check text-success me-2"></i>2 персональные консультации</li>
+                            <li class="mb-2"><i class="bi bi-check text-success me-2"></i>Корректировка плана под вас</li>
+                            <li class="mb-2"><i class="bi bi-check text-success me-2"></i>Поддержка в чате 24/7</li>
+                            <li class="mb-2"><i class="bi bi-check text-success me-2"></i>Анализ результатов</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary w-100">Выбрать программу</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Призыв к действию -->
+    <section class="cta-section">
+        <div class="container">
+            <h2 class="mb-4">Готовы начать путь к здоровью?</h2>
+            <p class="lead mb-4">Присоединяйтесь к программе и почувствуйте разницу уже через неделю!</p>
+            <a href="#pricing" class="btn btn-light btn-lg me-3">Выбрать программу</a>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5><i class="bi bi-droplet me-2"></i>Детокс-Программа</h5>
+                    <p>7-дневная программа очищения организма для восстановления энергии и улучшения самочувствия.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Контакты</h5>
+                    <p><i class="bi bi-telephone me-2"></i>+7 (909) 093-20-42</p>
+                    <p><i class="bi bi-envelope me-2"></i>info@detoxprogram.ru</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Ссылки</h5>
+                    <div class="footer-links">
+                        <a href="proper-nutrition.html">Главная</a>
+                        <a href="about.html">О нас</a>
+                        <a href="contact.html">Контакты</a>
+                    </div>
+                    <div class="social-icons mt-3">
+                        <a href="@xydeeempravilno"><i class="bi bi-instagram"></i></a>
+                      
+                        <a href="t.me/xydeeempravilno"><i class="bi bi-telegram"></i></a>
+                       
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p>&copy; 2025 Детокс-Программа. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

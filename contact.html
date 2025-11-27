@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты | Журнал Правильного Питания</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        :root {
+            --primary-color: #4caf50;
+            --secondary-color: #2e7d32;
+            --light-color: #f1f8e9;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f9f9f9;
+        }
+        
+        .navbar {
+            background-color: var(--secondary-color);
+        }
+        
+        .contact-hero {
+            background: linear-gradient(rgba(76, 175, 80, 0.9), rgba(46, 125, 50, 0.9));
+            color: white;
+            padding: 60px 0;
+            text-align: center;
+        }
+        
+        .contact-card {
+            background: white;
+            border-radius: 10px;
+            padding: 50px;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            text-align: center;
+            height: 40%;
+            border-top: 5px solid var(--primary-color);
+        }
+        
+        .contact-icon {
+            width: 70px;
+            height: 70px;
+            background: var(--light-color);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            color: var(--primary-color);
+            font-size: 30px;
+        }
+        
+        .contact-form {
+            background: white;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+        
+        .btn-primary {
+            background-color: var(--primary-color);
+            border-color: var(--primary-color);
+            padding: 12px 30px;
+        }
+        
+        .btn-primary:hover {
+            background-color: var(--secondary-color);
+            border-color: var(--secondary-color);
+        }
+        
+        .social-links a {
+            display: inline-block;
+            width: 40px;
+            height: 40px;
+            background: var(--primary-color);
+            color: white;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 40px;
+            margin: 0 5px;
+            transition: all 0.3s;
+        }
+        
+        .social-links a:hover {
+            background: var(--secondary-color);
+            transform: translateY(-4px);
+        }
+
+        
+        footer {
+            background-color: #1b5e20;
+            color: white;
+            padding: 30px 0;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-journal-text me-2"></i>Журнал ПП
+            </a>
+        </div>
+    </nav>
+
+    <!-- Шапка -->
+    <section class="contact-hero">
+        <div class="container">
+            <h1 class="display-5 fw-bold">Свяжитесь с нами</h1>
+            <p class="lead">Мы всегда рады вашим вопросам и предложениям</p>
+        </div>
+    </section>
+
+    <!-- Основной контент -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <!-- Контактная информация -->
+                <div class="col-lg-4 mb-4">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="bi bi-telephone"></i>
+                        </div>
+                        <h4>Телефон</h4>
+                        <p>+7 (909) 093-20-42</p>
+                        <small class="text-muted">Пн-Пт: 9:00-18:00</small>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 mb-4">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="bi bi-envelope"></i>
+                        </div>
+                        <h4>Email</h4>
+                        <p>info@pp-journal.ru</p>
+                        <p>redactor@pp-journal.ru</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 mb-4">
+                    <div class="contact-card">
+                        <div class="contact-icon">
+                            <i class="bi bi-geo-alt"></i>
+                        </div>
+                        <h4>Адрес</h4>
+                        <p>г. Москва, ул. Здоровая, д. 15</p>
+                        <small class="text-muted">БЦ "Витамин", 5 этаж</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row mt-4">
+                <div class="col-lg-8">
+                    <!-- Форма обратной связи -->
+                    <div class="contact-form">
+                        <h3 class="mb-4">Напишите нам</h3>
+                        <form>
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Имя *</label>
+                                    <input type="text" class="form-control" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label class="form-label">Email *</label>
+                                    <input type="email" class="form-control" required>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Тема</label>
+                                <input type="text" class="form-control">
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Сообщение *</label>
+                                <textarea class="form-control" rows="5" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Отправить сообщение</button>
+                        </form>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4">
+                    <!-- Дополнительная информация -->
+                    <div class="contact-card">
+                        <h4 class="mb-3">Редакция</h4>
+                        <p><strong>Главный редактор:</strong><br>Анна Петрова</p>
+                        <p><strong>Отдел рецептов:</strong><br>Мария Иванова</p>
+                        <p><strong>Научный отдел:</strong><br>Дмитрий Смирнов</p>
+                        
+                        
+                    </div>
+                    
+                    <!-- Часы работы -->
+                    <div class="contact-card mt-4">
+                        <h4 class="mb-3">Часы работы</h4>
+                        <p><strong>Редакция:</strong><br>Пн-Пт: 9:00-18:00</p>
+                        <p><strong>Техподдержка:</strong><br>Круглосуточно</p>
+                        <p><strong>Прием статей:</strong><br>Пн-Чт: 10:00-17:00</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer>
+
+        <div class="container text-center">
+                     <h5 class="mt-4">Мы в соцсетях</h5>
+                        <div class="social-links mt-3">
+                            <a href="@xydeeempravilno"><i class="bi bi-instagram"></i></a>
+
+                            <a href="t.me/xydeeempravilno"><i class="bi bi-telegram"></i></a>
+
+                       </div> 
+            <p>&copy; 2025 Журнал Правильного Питания. Все права защищены.</p>
+            <p class="mb-0">Здоровое питание - счастливая жизнь!</p>
+        </div>
+
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

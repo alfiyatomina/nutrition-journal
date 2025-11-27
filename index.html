@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Журнал о правильном питании: рецепты, планы, калькуляторы.">
+<meta name="keywords" content="правильное питание, рецепты, здоровье, калории">
+
+    <title>Журнал правильного питания</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <div class="collapse navbar-collapse" id="navbarNav">
+    <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+            <a class="nav-link" href="index.html">Главная</a>
+        </li>
+        <li class="nav-item">
+            <a class="nav-link" href="detox.html">Детокс-программа</a>
+        </li>
+    </ul>
+</div>
+      <!-- Навигация -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="bi bi-journal-text"></i> Журнал Питания
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Главная</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#articles">Статьи</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#recipes">Рецепты</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#meal-plans">Планы питания</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#calculator">Калькулятор</a>
+                    </li>
+                </ul>
+                <div class="d-flex">
+                    <button class="btn btn-outline-primary me-2" data-bs-toggle="modal" data-bs-target="#loginModal">Войти</button>
+                    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#registerModal">Регистрация</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Герой секция -->
+    <section id="home" class="hero-section">
+        <div class="container text-center">
+            <h1 class="display-4 fw-bold mb-4">Правильное питание - залог здоровья и долголетия</h1>
+            <p class="lead mb-4">Откройте для себя мир здорового питания с нашим журналом. Полезные рецепты, научные статьи и индивидуальные планы питания.</p>
+            <a href="#articles" class="btn btn-light btn-lg">Начать изучение</a>
+        </div>
+    </section>
+
+    <!-- Основной контент -->
+    <div class="container">
+        <!-- Популярные статьи -->
+        <section id="articles" class="mb-5">
+            <h2 class="section-title">Популярные статьи</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="img/10_foods_for_immunity.jpg" class="card-img-top" alt="Питание для иммунитета"/>
+                        <div class="card-body">
+                            <span class="category-badge">Здоровье</span>
+                            <h5 class="card-title mt-2">10 продуктов для укрепления иммунитета</h5>
+                            <p class="card-text">Узнайте, какие продукты помогут укрепить вашу иммунную систему в сезон простуд.</p>
+                            <div class="text-center mt-4">
+                            <a href="10-products.html" class="btn btn-outline-primary">Читать далее</a>
+                        </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="img/healthy_eating.jpg" class="card-img-top" alt="Суперфуды"/>
+                        <div class="card-body">
+                            <span class="category-badge">Питание</span>
+                            <h5 class="card-title mt-2">Суперфуды: мифы и реальность</h5>
+                            <p class="card-text">Разбираемся, какие продукты действительно заслуживают звания "суперфудов".</p>
+                            <div class="text-center mt-4">
+                            <a href="superfoods.html" class="btn btn-outline-primary">Читать далее</a>
+                        </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <img src="img/nutrition_for_the_brain.jpg" class="card-img-top" alt="Питание для мозга"/>
+                        <div class="card-body">
+                            <span class="category-badge">Мозг</span>
+                            <h5 class="card-title mt-2">Питание для продуктивной работы мозга</h5>
+                            <p class="card-text">Какие продукты улучшают когнитивные функции и помогают сосредоточиться.</p>
+                            <div class="text-center mt-4">
+                            <a href="brain-food.html" class="btn btn-outline-primary">Читать далее</a>
+                        </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Рецепты -->
+        <section id="recipes" class="mb-5">
+            <h2 class="section-title">Полезные рецепты</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="recipe-category">
+                        <h4>Завтраки</h4>
+                        <div class="list-group">
+                            <a href="recepi15min.html" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                                Овсянка с ягодами и орехами
+                                <span class="badge bg-primary rounded-pill">15 мин</span>
+                            </a>
+                            <a href="eggs10min.html" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                                Тост с авокадо и яйцом-пашот
+                                <span class="badge bg-primary rounded-pill">10 мин</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="recipe-category">
+                        <h4>Обеды</h4>
+                        <div class="list-group">
+                            <a href="broccoli.html" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                                Суп-пюре из брокколи
+                                <span class="badge bg-primary rounded-pill">30 мин</span>
+                            </a>
+                            <a href="fish.html" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center">
+                                Лосось с овощами на пару
+                                <span class="badge bg-primary rounded-pill">20 мин</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Планы питания -->
+        <section id="meal-plans" class="mb-5">
+            <h2 class="section-title">Планы питания</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="card text-center">
+                        <div class="card-body">
+                            <div class="feature-icon">
+                                <i class="bi bi-droplet"></i>
+                            </div>
+                            <h5 class="card-title">Детокс-программа</h5>
+                            <p class="card-text">7-дневный план для очищения организма и восстановления энергии.</p>
+                            <a href="detox.html" class="btn btn-primary">Подробнее</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card text-center">
+                        <div class="card-body">
+                            <div class="feature-icon">
+                                <i class="bi bi-arrow-down"></i>
+                            </div>
+                            <h5 class="card-title">Для снижения веса</h5>
+                            <p class="card-text">Сбалансированное питание для здорового и устойчивого снижения веса.</p>
+                            <a href="weight-loss.html" class="btn btn-primary">Подробнее</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Пример плана питания -->
+        <div class="row mb-5">
+            <div class="col-12">
+                <h4>Пример дня из плана питания</h4>
+                <div class="meal-plan-day">
+                    <div class="row">
+                        <div class="col-md-3">
+                            <div class="meal-time">Завтрак (8:00)</div>
+                            <p>Овсяная каша с ягодами и орехами</p>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="meal-time">Перекус (11:00)</div>
+                            <p>Яблоко и горсть миндаля</p>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="meal-time">Обед (14:00)</div>
+                            <p>Куриная грудка с киноа и салатом</p>
+                        </div>
+                        <div class="col-md-3">
+                            <div class="meal-time">Ужин (19:00)</div>
+                            <p>Запеченная рыба с овощами</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Калькулятор калорий -->
+        <section id="calculator" class="mb-5">
+            <h2 class="section-title">Калькулятор калорий</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="nutrition-card">
+                        <h4>Рассчитайте вашу суточную норму</h4>
+                        <form id="calorie-calculator">
+                            <div class="mb-3">
+                                <label for="gender" class="form-label">Пол</label>
+                                <select class="form-select" id="gender">
+                                    <option value="male">Мужской</option>
+                                    <option value="female">Женский</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label for="age" class="form-label">Возраст</label>
+                                <input type="number" class="form-control" id="age" min="15" max="100" value="30">
+                            </div>
+                            <div class="mb-3">
+                                <label for="weight" class="form-label">Вес (кг)</label>
+                                <input type="number" class="form-control" id="weight" min="40" max="200" value="70">
+                            </div>
+                            <div class="mb-3">
+                                <label for="height" class="form-label">Рост (см)</label>
+                                <input type="number" class="form-control" id="height" min="140" max="220" value="170">
+                            </div>
+                            <div class="mb-3">
+                                <label for="activity" class="form-label">Уровень активности</label>
+                                <select class="form-select" id="activity">
+                                    <option value="1.2">Сидячий образ жизни</option>
+                                    <option value="1.375">Легкая активность (1-3 раза в неделю)</option>
+                                    <option value="1.55" selected>Умеренная активность (3-5 раз в неделю)</option>
+                                    <option value="1.725">Высокая активность (6-7 раз в неделю)</option>
+                                    <option value="1.9">Очень высокая активность</option>
+                                </select>
+                            </div>
+                            <button type="button" class="btn btn-primary" id="calculate-btn">Рассчитать</button>
+                        </form>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="nutrition-card">
+                        <h4>Ваши результаты</h4>
+                        <div id="results" class="text-center py-4">
+                            <p>Введите данные и нажмите "Рассчитать"</p>
+                        </div>
+                        <div class="mt-4">
+                            <h5>Рекомендации по БЖУ</h5>
+                            <div class="mb-2">
+                                <span>Белки: 30%</span>
+                                <div class="progress">
+                                    <div class="progress-bar progress-bar-custom" role="progressbar" style="width: 30%"></div>
+                                </div>
+                            </div>
+                            <div class="mb-2">
+                                <span>Жиры: 25%</span>
+                                <div class="progress">
+                                    <div class="progress-bar progress-bar-custom" role="progressbar" style="width: 25%"></div>
+                                </div>
+                            </div>
+                            <div class="mb-2">
+                                <span>Углеводы: 45%</span>
+                                <div class="progress">
+                                    <div class="progress-bar progress-bar-custom" role="progressbar" style="width: 45%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Отзывы -->
+        <section class="mb-5">
+            <h2 class="section-title">Отзывы наших читателей</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="testimonial-card">
+                        <p>"Благодаря журналу я полностью изменила свой подход к питанию. Похудела на 8 кг за 3 месяца и чувствую себя прекрасно!"</p>
+                        <div class="d-flex align-items-center">
+                            <img src="https://randomuser.me/api/portraits/women/32.jpg" class="rounded-circle me-3" width="50" height="50" alt="Мария">
+                            <div>
+                                <strong>Мария Иванова</strong>
+                                <div class="text-muted">Читательница с 2022 года</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testimonial-card">
+                        <p>"Рецепты из журнала стали постоянными в моем меню. Вкусно, полезно и быстро готовится. Рекомендую всем!"</p>
+                        <div class="d-flex align-items-center">
+                            <img src="https://randomuser.me/api/portraits/men/54.jpg" class="rounded-circle me-3" width="50" height="50" alt="Алексей">
+                            <div>
+                                <strong>Алексей Петров</strong>
+                                <div class="text-muted">Читатель с 2021 года</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="testimonial-card">
+                        <p>"План питания помог мне набрать мышечную массу без лишнего жира. Отличные рекомендации и поддержка!"</p>
+                        <div class="d-flex align-items-center">
+                            <img src="https://randomuser.me/api/portraits/men/76.jpg" class="rounded-circle me-3" width="50" height="50" alt="Дмитрий">
+                            <div>
+                                <strong>Дмитрий Сидоров</strong>
+                                <div class="text-muted">Читатель с 2025 года</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>Журнал правильного питания</h5>
+                    <p>Ваш надежный проводник в мире здорового питания и образа жизни.</p>
+                </div>
+                <div class="col-md-2">
+                    <h5>Разделы</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#home">Главная</a></li>
+                        <li><a href="#articles">Статьи</a></li>
+                        <li><a href="#recipes">Рецепты</a></li>
+                        <li><a href="#meal-plans">Планы питания</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5>Контакты</h5>
+                    <ul class="list-unstyled">
+                        <li><i class="bi bi-envelope me-2"></i> info@nutritionjournal.ru</li>
+                        <li><i class="bi bi-telephone me-2"></i> +7 (909) 093-20-42</li>
+                        <li><i class="bi bi-geo-alt me-2"></i> Москва, ул. Здоровья, 15</li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5>Подпишитесь на рассылку</h5>
+                    <div class="input-group mb-3">
+                        <input type="email" class="form-control" placeholder="Ваш email">
+                        <button class="btn btn-primary" type="button">Подписаться</button>
+                    </div>
+                    <div class="d-flex">
+
+                        <a href="@xydeeempravilno" class="me-3 text-light"><i class="bi bi-instagram fs-4"></i></a>
+                        <a href="t.me/xydeeempravilno" class="me-3 text-light"><i class="bi bi-telegram fs-4"></i></a>
+
+                    </div>
+                </div>
+            </div>
+            <hr class="mt-4 mb-3">
+            <div class="text-center">
+                <p>&copy; 2025 Журнал правильного питания. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальные окна -->
+    <!-- Модальное окно входа -->
+    <div class="modal fade" id="loginModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Вход в аккаунт</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label for="loginEmail" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="loginEmail">
+                        </div>
+                        <div class="mb-3">
+                            <label for="loginPassword" class="form-label">Пароль</label>
+                            <input type="password" class="form-control" id="loginPassword">
+                        </div>
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="rememberMe">
+                            <label class="form-check-label" for="rememberMe">Запомнить меня</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Войти</button>
+                    </form>
+                </div>
+                <div class="modal-footer justify-content-center">
+                    <p>Нет аккаунта? <a href="#" data-bs-toggle="modal" data-bs-target="#registerModal" data-bs-dismiss="modal">Зарегистрируйтесь</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Модальное окно регистрации -->
+    <div class="modal fade" id="registerModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Регистрация</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label for="registerName" class="form-label">Имя</label>
+                            <input type="text" class="form-control" id="registerName">
+                        </div>
+                        <div class="mb-3">
+                            <label for="registerEmail" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="registerEmail">
+                        </div>
+                        <div class="mb-3">
+                            <label for="registerPassword" class="form-label">Пароль</label>
+                            <input type="password" class="form-control" id="registerPassword">
+                        </div>
+                        <div class="mb-3">
+                            <label for="registerConfirmPassword" class="form-label">Подтвердите пароль</label>
+                            <input type="password" class="form-control" id="registerConfirmPassword">
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Зарегистрироваться</button>
+                    </form>
+                </div>
+                <div class="modal-footer justify-content-center">
+                    <p>Уже есть аккаунт? <a href="#" data-bs-toggle="modal" data-bs-target="#loginModal" data-bs-dismiss="modal">Войдите</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS и зависимости -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom Scripts -->
+    <script src="js/main.js"></script>
+</body>
+</html>
